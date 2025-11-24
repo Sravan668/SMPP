@@ -8,6 +8,10 @@
 
 // Build: g++ -std=c++11 smscsimulator.cpp -o MLSMSCSimulator && ./MLSMSCSimulator
 
+#if defined(__BYTE_ORDER__) && __BYTE_ORDER__ == __ORDER_BIG_ENDIAN__
+#error "We only support little-endian architectures"
+#endif
+
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
